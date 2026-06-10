@@ -1,0 +1,429 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --bg-color: #0c0c0d;
+    --bg-blc-color: #000000;
+    --bgbl-clr: #000;
+    --bg-caixa: #d1e5e4;
+    --bg-btn: #031426;
+}
+
+body{
+    background: #f2f2f2;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.navegacao{
+    width: 100%;
+    padding: 1.25em;
+    background: #ffffff;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.logo i{
+    margin-left: 2em;
+}
+.lista{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 3.5em;
+    /*position: relative;*/
+}
+.lista li{
+    margin: 8px;
+    list-style: none;
+}
+.lista li, a{
+    text-decoration: none;
+    color: #687170;
+}
+.lista li, .btn-entrar{
+    margin: 0.95em;
+}
+
+.btn-entrar{
+    margin-right: 0.85em;
+    background: var(--bg-btn);
+    color: #ffffff;
+    padding: 0.5em;
+    border: none;
+    border-radius: 0.35rem;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+}
+.cabecalho{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+     margin: 0;
+    padding: 5em;
+    background: linear-gradient(360deg,var(--bg-blc-color,--bg-color,--bgbl-clr))
+}
+.cabecalho h1{
+    color: #ffffff;
+    text-align: center;
+    margin-top: 2.25em;
+    font-family: 'Montserrat';
+    font-weight: 800px;
+    font-size: clamp(1.35rem, 5vw, 3rem);
+}
+.cabecalho p{
+    color: var(--bg-caixa);
+    text-align: center;
+    margin-top: 0.8rem;
+    font-family: 'Open Sans', sans-serif;
+}
+h1 span{
+    color: #fe682d;
+}
+
+
+.btn-comecar{
+    margin: 2rem 0 0 0;
+    padding: 1.25em;
+    border: none;
+    border-radius: 0.65em;
+}
+.btn-comecar span, i{
+    margin: 10px;
+}
+.btn-comecar span{
+    font-family: 'Open Sans', sans-serif;
+}
+.conteudo-principal h2{
+    margin-top: 2em;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2rem;
+}
+.conteudo-principal p{
+    font-family: 'Open Sans';
+    color: #687170;
+}
+.conteudo-principal h2, p{
+    text-align: center;
+ }
+ .caixa-maior{
+    margin: 2em ;
+    display: grid;
+    grid-auto-columns:24em;
+    grid-auto-rows: 10em;
+    grid-template-areas: 
+    "caixa1 caixa2 caixa3"
+    "caixa4 caixa5 caixa6";
+    gap: 1.25em;
+    align-content: center;
+    justify-content: center;
+
+ }
+ .caixas{
+
+   /* background-color: #dde2e2;*/
+   background: #ffffff;
+    border-radius: 0.65rem;
+    /*position: relative;*/
+    border: 0.01rem solid #dcdcdc;
+    /*box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;*/
+
+ }
+ .caixinha{
+    background-color: #f2f2f2;
+    height: 2.25em;
+    width: 2.25em;
+    margin-top: 1.25em;
+    margin-left: 1.25em;
+   /* position: absolute;
+    left: 1.25em;
+    top: 1.25em;*/
+    border-radius: 0.35rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ h3{
+    text-align: left;
+    margin: 1.25em 0 0 1.3em;
+    font-family: "Space Grotesk", sans-serif;
+ }
+.caixas p{
+    text-align: left;
+    margin-top: 0.5em;
+    margin-left: 1.3em;
+    font-family: 'Open Sans', sans-serif;
+ }
+ .caixinha img{
+    height: 20px;
+    width: 20px;
+ }
+ .pronto-rev-caixa{
+    width: 100%;
+    margin-top: 4em;
+    padding: 4em;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+ }
+.numero span{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: auto auto auto auto;
+ }
+ .numero p{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 12px;
+ }
+ .pronto-preto{
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+     margin: 0;
+    padding: 3.5em;
+    background: linear-gradient(360deg,var(--bg-blc-color,--bg-color,--bgbl-clr))
+ }
+ .pronto-preto h4{
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+     font-size: clamp(1.25rem, 5vw, 2rem);
+ }
+ .pronto-preto p{
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1em;
+ }
+ .rodape{
+    background: #ffffff;
+    padding: 2.5em;
+    width: 100%;
+ }
+ .rodape p{
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.85rem;
+ }
+
+@media (max-width: 600px){ 
+    .lista li, a{
+        display: none;
+    }
+    .caixa-maior{
+    margin: 0.9em ;
+    display: grid;
+    grid-auto-columns: 18em;
+    grid-auto-rows: 8em;
+    grid-template-areas: 
+    "caixa1 caixa2"
+    "caixa3 caixa4"
+    "caixa5 caixa6";
+    gap: 0.75em;
+    align-content: center;
+    justify-content: center;
+ }
+   h3{ 
+    text-align: left;
+    margin: 0.95em 0 0 0.8em;
+    font-family: "Space Grotesk", sans-serif;
+ }
+.caixas p{
+    text-align: left;
+    margin-top: 0.1em;
+    margin-left: 1.3em;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 10px;
+ }
+ .pronto-rev-caixa{
+    width: 100%;
+    margin-top: 3em;
+    padding: 4em;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+ }
+.numero span{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 2em;
+    font-weight: bold;
+    margin: auto auto auto auto;
+ }
+ .numero p{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 8px;
+ }
+.pronto-preto h4{
+    color: #ffffff;
+    text-align: center;
+    font-family: "Space Grotesk", sans-serif;
+     font-size: 1.25em;
+ }
+ .pronto-preto p{
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.7em;
+ }
+
+
+  .rodape{
+    background: #ffffff;
+    padding: 1.8em;
+    width: 100%;
+ }
+ .rodape p{
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.65rem;
+ }
+}
+
+@media (max-width: 360px)  { 
+   .lista li, a{
+        display: none;
+    }
+
+.btn-entrar{
+    margin-right: 0.2em;
+    background: var(--bg-btn);
+    color: #ffffff;
+    padding: 0.5em;
+    border: none;
+    border-radius: 0.35rem;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+}
+.cabecalho{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+     margin: 0;
+    padding: 3.5em;
+    background: linear-gradient(360deg,var(--bg-blc-color,--bg-color,--bgbl-clr))
+}
+.cabecalho h1{
+    color: #ffffff;
+    text-align: center;
+    margin-top: 4em;
+    font-family: 'Montserrat';
+    font-weight: 300px;
+    font-size: 1.15em;
+}
+.cabecalho p{
+    color: var(--bg-caixa);
+    text-align: center;
+    margin-top: 0.8rem;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 8px;
+}
+
+
+.btn-comecar{
+    margin: 2rem 0 0 0;
+    padding: 1em;
+    border: none;
+    border-radius: 0.65em;
+}
+.btn-comecar span, i{
+    margin: 8px;
+}
+    .caixa-maior{
+    margin: 1em 0.85em 0 0.85em;
+    display: grid;
+    grid-auto-columns: 18em;
+    grid-auto-rows: 8em;
+    grid-template-areas: 
+    "caixa1"
+    "caixa2 "
+    "caixa3"
+    "caixa4"
+    "caixa5"
+    "caixa6";
+    gap: 0.55em;
+    align-content: center;
+    justify-content: center;
+ }
+ .conteudo-principal h2{
+    margin-top: 1.8em;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.5rem;
+}
+.conteudo-principal p{
+    font-family: 'Open Sans';
+    font-size: 10px;
+    color: #687170;
+}
+   h3{ 
+    text-align: left;
+    margin: 0.95em 0 0 0.8em;
+    font-family: "Space Grotesk", sans-serif;
+ }
+.caixas p{
+    text-align: left;
+    margin-top: 0.1em;
+    margin-left: 1.3em;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 10px;
+ }
+ .pronto-rev-caixa{
+    width: 100%;
+    margin-top: 3em;
+    padding: 3.5em;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+ }
+.numero span{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: auto auto auto auto;
+ }
+ .numero p{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 5px;
+ }
+.pronto-preto h4{
+    color: #ffffff;
+    text-align: center;
+    font-family: "Space Grotesk", sans-serif;
+     font-size: 1.25em;
+ }
+ .pronto-preto p{
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.4em;
+ }
+
+
+  .rodape{
+    background: #ffffff;
+    padding: 1.8em;
+    width: 100%;
+ }
+ .rodape p{
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.5rem;
+ } 
+}
